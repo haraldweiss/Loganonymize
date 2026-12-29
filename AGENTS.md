@@ -25,7 +25,9 @@ If `user.email` is unset, empty, or fake — **stop, fix it, then proceed**. Pas
 - Supported AI providers: OpenAI, Anthropic, Gemini, Mammouth, Ollama (local), Custom API
 - Deployed via Cloudflare Pages/Workers; `_headers` controls CSP + cache + PNA
 - Default branch: `main`, remote: `github.com:haraldweiss/Loganonymize`
-- No GitHub ruleset (force-push works)
+- Active default-branch ruleset blocks deletion and force pushes on `main`; feature
+  and `dependabot/**` branches remain outside its scope. No bypass actors. See
+  [README](README.md#branch-protection-and-dependabot) for the current ruleset.
 
 ---
 
